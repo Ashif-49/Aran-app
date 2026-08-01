@@ -402,6 +402,6 @@ For issues, questions, or suggestions:
 
 ---
 
-**Last Updated:** February 23, 
+**Last Updated:** February 23, 2026
 
 **Built with ❤️ for Women's Safety**
